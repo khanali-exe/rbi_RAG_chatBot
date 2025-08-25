@@ -1,0 +1,48 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.ipynb_checkpoints
+.DS_Store
+
+# Virtual envs & secrets
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+
+# Builds / caches
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.pytype/
+.cache/
+
+# Vector DB / indexes / local data
+chroma/
+chroma_db/
+vectorstore/
+db/
+data/
+datasets/
+*.db
+*.parquet
+*.sqlite
+
+# Models / big weights
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+
+# Logs
+logs/
+
+# OS/IDE
+Thumbs.db
+.vscode/
+.idea/
